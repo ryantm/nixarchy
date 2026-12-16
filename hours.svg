@@ -7,6 +7,7 @@
 <rect class="bar" x="280.3" y="183.8" width="233.3" height="8.2" fill="#7aa2f7"><title>2026-12-14 hosted: 2.4 h</title></rect>
 <rect class="bar" x="280.3" y="34.0" width="233.3" height="149.8" fill="#e0af68"><title>2026-12-14 self-hosted: 43.2 h</title></rect>
 <rect class="bar" x="515.7" y="191.0" width="233.3" height="1.0" fill="#7aa2f7"><title>2026-12-15 hosted: 0.3 h</title></rect>
+<rect class="bar" x="515.7" y="107.7" width="233.3" height="83.3" fill="#e0af68"><title>2026-12-15 self-hosted: 24.0 h</title></rect>
 <rect x="44" y="212" width="8" height="8" fill="#7aa2f7"/><text x="56" y="220" fill="#a9b1d6">hosted</text>
 <rect x="154" y="212" width="8" height="8" fill="#e0af68"/><text x="166" y="220" fill="#a9b1d6">self-hosted</text>
 </svg>
