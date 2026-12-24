@@ -155,3 +155,12 @@
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158525633063, "job": "bump", "queued_s": 7, "run_s": 71, "runner": "hosted", "workflow": "omarchy"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158566634171, "job": "bump", "queued_s": 18, "run_s": 215, "runner": "hosted", "workflow": "update"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158569144561, "job": "publish", "queued_s": 7, "run_s": 9, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-23", "id": 158585421267, "job": "stats", "queued_s": 6, "run_s": 23, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158608092970, "job": "prepare", "queued_s": 7, "run_s": 1192, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158611225490, "job": "review", "queued_s": 7, "run_s": 38, "runner": "hosted", "workflow": "review"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158621670955, "job": "report", "queued_s": 6, "run_s": 5, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158672571621, "job": "pin-proposal", "queued_s": 7, "run_s": 264, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158672571884, "job": "bump", "queued_s": 7, "run_s": 333, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-24", "id": 159389502610, "job": "bump", "queued_s": 7, "run_s": 70, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-24", "id": 159428069781, "job": "bump", "queued_s": 7, "run_s": 376, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-24", "id": 159431524240, "job": "publish", "queued_s": 8, "run_s": 10, "runner": "hosted", "workflow": "update"}
