@@ -2,6 +2,7 @@
   lib,
   fetchFromGitHub,
   cmake,
+  ninja,
   mkHyprlandPlugin,
   nix-update,
   writeShellApplication,
@@ -20,7 +21,10 @@ mkHyprlandPlugin (finalAttrs: {
     hash = "sha256-dDeuwS5SNIgst/1QZt0ODJAHJYfAWHsWmgdLawtKix4=";
   };
 
-  nativeBuildInputs = [ cmake ];
+  nativeBuildInputs = [
+    cmake
+    ninja
+  ];
 
   # CMakeLists installs titlebars.so to lib/omarchy-hyprland-titlebars/, the
   # directory the tree's workspace-modes.lua is rewritten to load from.
