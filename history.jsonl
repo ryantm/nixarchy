@@ -189,3 +189,13 @@
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-26", "id": 160643752962, "job": "bump", "queued_s": 6, "run_s": 351, "runner": "hosted", "workflow": "flake update"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-26", "id": 160643753231, "job": "pin-proposal", "queued_s": 5, "run_s": 187, "runner": "hosted", "workflow": "flake update"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161089117095, "job": "bump", "queued_s": 6, "run_s": 66, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161107757966, "job": "bump", "queued_s": 20, "run_s": 1177, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-27", "id": 161114150298, "job": "stats", "queued_s": 6, "run_s": 20, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161114986871, "job": "publish", "queued_s": 7, "run_s": 10, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161130776800, "job": "prepare", "queued_s": 6, "run_s": 988, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161132301611, "job": "review", "queued_s": 6, "run_s": 37, "runner": "hosted", "workflow": "review"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161136871645, "job": "report", "queued_s": 5, "run_s": 5, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161166183117, "job": "bump", "queued_s": 7, "run_s": 310, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161166183410, "job": "pin-proposal", "queued_s": 8, "run_s": 308, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161732202059, "job": "bump", "queued_s": 6, "run_s": 66, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-28", "id": 161778432502, "job": "bump", "queued_s": 7, "run_s": 1218, "runner": "hosted", "workflow": "update"}
