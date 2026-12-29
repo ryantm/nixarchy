@@ -197,5 +197,35 @@
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161136871645, "job": "report", "queued_s": 5, "run_s": 5, "runner": "hosted", "workflow": "omarchy-edge"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161166183117, "job": "bump", "queued_s": 7, "run_s": 310, "runner": "hosted", "workflow": "flake update"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161166183410, "job": "pin-proposal", "queued_s": 8, "run_s": 308, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-27", "id": 161202069049, "job": "stable-session", "queued_s": 0, "run_s": 86400, "runner": "self-hosted", "workflow": "weekly"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-27", "id": 161289267117, "job": "install-stock-iso", "queued_s": 0, "run_s": 86400, "runner": "self-hosted", "workflow": "weekly"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161732202059, "job": "bump", "queued_s": 6, "run_s": 66, "runner": "hosted", "workflow": "omarchy"}
 {"attempt": 1, "conclusion": "cancelled", "day": "2026-12-28", "id": 161778432502, "job": "bump", "queued_s": 7, "run_s": 1218, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161803757904, "job": "stats", "queued_s": 7, "run_s": 17, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161811819811, "job": "lint", "queued_s": 5, "run_s": 33, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161811820094, "job": "build gate", "queued_s": 5, "run_s": 4, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161811915336, "job": "apps", "queued_s": 6, "run_s": 72, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161811915342, "job": "carry", "queued_s": 18, "run_s": 23, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161811915362, "job": "devenv-presets", "queued_s": 7, "run_s": 96, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812340515, "job": "omarchy", "queued_s": 8, "run_s": 1794, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812340558, "job": "box-vms (greetd, .#checks.x86_64-linux.greetd)", "queued_s": 8, "run_s": 2226, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812340608, "job": "box-vms (box, .#checks.x86_64-linux.wifi-hwsim .#checks.x86_64-linux.update-launch-vm .#checks.x8...", "queued_s": 21, "run_s": 1027, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812340682, "job": "box-vms (greeter, .#checks.x86_64-linux.greeter-theme)", "queued_s": 6, "run_s": 622, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812340804, "job": "box-vms (terminal-config-activation, .#checks.x86_64-linux.terminal-config-activation)", "queued_s": 7, "run_s": 325, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341170, "job": "system-checks", "queued_s": 6, "run_s": 1343, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341240, "job": "system-session", "queued_s": 7, "run_s": 1485, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341251, "job": "system-build", "queued_s": 7, "run_s": 831, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341347, "job": "options (home, .#checks.x86_64-linux.options-home, false)", "queued_s": 17, "run_s": 121, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341401, "job": "options (system, .#checks.x86_64-linux.options-system, false)", "queued_s": 10, "run_s": 237, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341644, "job": "options (files, .#checks.x86_64-linux.options-files, true)", "queued_s": 14, "run_s": 304, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161812341752, "job": "options (microvm, .#checks.x86_64-linux.options-microvm, false)", "queued_s": 8, "run_s": 82, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161814459707, "job": "propose", "queued_s": 7, "run_s": 17, "runner": "hosted", "workflow": "weekly"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161827855429, "job": "system", "queued_s": 6, "run_s": 2, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-28", "id": 161835589026, "job": "box", "queued_s": 7, "run_s": 2, "runner": "hosted", "workflow": "build"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161839055947, "job": "prepare", "queued_s": 6, "run_s": 995, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161842264111, "job": "review", "queued_s": 6, "run_s": 40, "runner": "hosted", "workflow": "review"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161849284827, "job": "report", "queued_s": 5, "run_s": 4, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161908159313, "job": "bump", "queued_s": 6, "run_s": 304, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161908159912, "job": "pin-proposal", "queued_s": 6, "run_s": 285, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-29", "id": 162466397205, "job": "bump", "queued_s": 7, "run_s": 156, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-29", "id": 162520547098, "job": "bump", "queued_s": 6, "run_s": 1218, "runner": "hosted", "workflow": "update"}
