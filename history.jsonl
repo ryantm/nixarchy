@@ -237,3 +237,11 @@
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-29", "id": 162605203742, "job": "pin-proposal", "queued_s": 7, "run_s": 290, "runner": "hosted", "workflow": "flake update"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163229976262, "job": "bump", "queued_s": 7, "run_s": 68, "runner": "hosted", "workflow": "omarchy"}
 {"attempt": 1, "conclusion": "cancelled", "day": "2026-12-30", "id": 163269938453, "job": "bump", "queued_s": 7, "run_s": 1220, "runner": "hosted", "workflow": "update"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-30", "id": 163281520964, "job": "stats", "queued_s": 8, "run_s": 19, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163305133973, "job": "prepare", "queued_s": 6, "run_s": 1154, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163307017243, "job": "review", "queued_s": 6, "run_s": 37, "runner": "hosted", "workflow": "review"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163316142998, "job": "report", "queued_s": 22, "run_s": 10, "runner": "hosted", "workflow": "omarchy-edge"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163347664011, "job": "bump", "queued_s": 6, "run_s": 241, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163347664485, "job": "pin-proposal", "queued_s": 5, "run_s": 194, "runner": "hosted", "workflow": "flake update"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-31", "id": 163964848998, "job": "bump", "queued_s": 6, "run_s": 72, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-31", "id": 163998360725, "job": "bump", "queued_s": 18, "run_s": 1217, "runner": "hosted", "workflow": "update"}
